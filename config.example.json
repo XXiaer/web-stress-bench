@@ -1,0 +1,17 @@
+{
+  "url": "http://127.0.0.1:8000/",
+  "mode": "step",
+  "method": "GET",
+  "headers": {
+    "Accept": "application/json"
+  },
+  "body": "",
+  "start_concurrency": 10,
+  "step": 20,
+  "max_concurrency": 200,
+  "stage_duration": 10,
+  "timeout": 5.0,
+  "max_error_rate": 10.0,
+  "max_p95_ms": 3000.0,
+  "keep_alive": true
+}
